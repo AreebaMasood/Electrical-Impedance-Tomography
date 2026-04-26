@@ -1,0 +1,33 @@
+# Default configuration for KTC Benchmark Framework
+
+# Methods to benchmark
+methods:
+  - linear_reconstruction
+  - gauss_newton_tv
+  - cnn_postproc
+
+# Difficulty levels to evaluate (1-7)
+levels: [1, 2, 3, 4, 5, 6, 7]
+
+# Samples to evaluate (A, B, C)
+samples: ["A", "B", "C"]
+
+# Method-specific configurations
+method_configs:
+  linear_reconstruction:
+    lambda: 0.1
+    mesh_size: 64
+
+  gauss_newton_tv:
+    n_iterations: 5
+    alpha: 0.01
+    beta: 0.0001
+
+  cnn_postproc:
+    input_channels: 1
+    use_pretrained: false
+
+# Metric configuration
+metrics:
+  ssim_window_size: 7
+  failure_threshold: 0.1

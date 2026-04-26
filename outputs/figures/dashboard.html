@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset='utf-8'>
+<title>KTC 2023 Benchmark Results</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 40px; background: #f5f5f5; }
+h1, h2 { color: #2c3e50; }
+.section { background: white; padding: 20px; margin: 20px 0; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+.image-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(400px, 1fr)); gap: 15px; }
+.image-card { text-align: center; }
+.image-card img { max-width: 100%; border: 1px solid #ddd; border-radius: 4px; }
+.metric-table { width: 100%; border-collapse: collapse; }
+.metric-table th, .metric-table td { padding: 10px; border: 1px solid #ddd; text-align: center; }
+.metric-table th { background: #34495e; color: white; }
+.metric-table tr:nth-child(even) { background: #f9f9f9; }
+.leaderboard-1 { background: gold !important; }
+.leaderboard-2 { background: silver !important; }
+.leaderboard-3 { background: #cd7f32 !important; }
+</style>
+</head><body>
+<h1>KTC 2023 Reconstruction Benchmark</h1>
+<p>Automated evaluation report comparing EIT reconstruction methods.</p>
+<div class='section'>
+<h2>Leaderboard</h2>
+<table class='metric-table'>
+<tr><th>Rank</th><th>Method</th><th>Mean Score</th><th>Total Score</th></tr>
+<tr class='leaderboard-1'><td>1</td><td>gauss_newton_tv</td><td>0.6670</td><td>2.00</td></tr>
+<tr class='leaderboard-2'><td>2</td><td>linear_reconstruction</td><td>0.0116</td><td>0.24</td></tr>
+<tr class='leaderboard-3'><td>3</td><td>cnn_postproc</td><td>0.0000</td><td>0.00</td></tr>
+</table></div>
+<div class='section'>
+<h2>Per-Level Summaries</h2>
+<div class='image-grid'>
+<div class='image-card'><img src='level_summaries\level_1.png' /><p>level_1</p></div>
+<div class='image-card'><img src='level_summaries\level_2.png' /><p>level_2</p></div>
+<div class='image-card'><img src='level_summaries\level_3.png' /><p>level_3</p></div>
+<div class='image-card'><img src='level_summaries\level_4.png' /><p>level_4</p></div>
+<div class='image-card'><img src='level_summaries\level_5.png' /><p>level_5</p></div>
+<div class='image-card'><img src='level_summaries\level_6.png' /><p>level_6</p></div>
+<div class='image-card'><img src='level_summaries\level_7.png' /><p>level_7</p></div>
+</div></div>
+<div class='section'>
+<h2>Metric Charts</h2>
+<div class='image-grid'>
+<div class='image-card'><img src='charts\mean_dice_by_level.png' /><p>mean_dice_by_level</p></div>
+<div class='image-card'><img src='charts\mean_dice_level1.png' /><p>mean_dice_level1</p></div>
+<div class='image-card'><img src='charts\mean_dice_level2.png' /><p>mean_dice_level2</p></div>
+<div class='image-card'><img src='charts\mean_dice_level3.png' /><p>mean_dice_level3</p></div>
+<div class='image-card'><img src='charts\mean_dice_level4.png' /><p>mean_dice_level4</p></div>
+<div class='image-card'><img src='charts\mean_dice_level5.png' /><p>mean_dice_level5</p></div>
+<div class='image-card'><img src='charts\mean_dice_level6.png' /><p>mean_dice_level6</p></div>
+<div class='image-card'><img src='charts\mean_dice_level7.png' /><p>mean_dice_level7</p></div>
+<div class='image-card'><img src='charts\official_score_by_level.png' /><p>official_score_by_level</p></div>
+<div class='image-card'><img src='charts\official_score_level1.png' /><p>official_score_level1</p></div>
+<div class='image-card'><img src='charts\official_score_level2.png' /><p>official_score_level2</p></div>
+<div class='image-card'><img src='charts\official_score_level3.png' /><p>official_score_level3</p></div>
+<div class='image-card'><img src='charts\official_score_level4.png' /><p>official_score_level4</p></div>
+<div class='image-card'><img src='charts\official_score_level5.png' /><p>official_score_level5</p></div>
+<div class='image-card'><img src='charts\official_score_level6.png' /><p>official_score_level6</p></div>
+<div class='image-card'><img src='charts\official_score_level7.png' /><p>official_score_level7</p></div>
+<div class='image-card'><img src='charts\pixel_accuracy_by_level.png' /><p>pixel_accuracy_by_level</p></div>
+<div class='image-card'><img src='charts\pixel_accuracy_level1.png' /><p>pixel_accuracy_level1</p></div>
+<div class='image-card'><img src='charts\pixel_accuracy_level2.png' /><p>pixel_accuracy_level2</p></div>
+<div class='image-card'><img src='charts\pixel_accuracy_level3.png' /><p>pixel_accuracy_level3</p></div>
+<div class='image-card'><img src='charts\pixel_accuracy_level4.png' /><p>pixel_accuracy_level4</p></div>
+<div class='image-card'><img src='charts\pixel_accuracy_level5.png' /><p>pixel_accuracy_level5</p></div>
+<div class='image-card'><img src='charts\pixel_accuracy_level6.png' /><p>pixel_accuracy_level6</p></div>
+<div class='image-card'><img src='charts\pixel_accuracy_level7.png' /><p>pixel_accuracy_level7</p></div>
+<div class='image-card'><img src='charts\runtime_seconds_by_level.png' /><p>runtime_seconds_by_level</p></div>
+<div class='image-card'><img src='charts\runtime_seconds_level1.png' /><p>runtime_seconds_level1</p></div>
+<div class='image-card'><img src='charts\runtime_seconds_level2.png' /><p>runtime_seconds_level2</p></div>
+<div class='image-card'><img src='charts\runtime_seconds_level3.png' /><p>runtime_seconds_level3</p></div>
+<div class='image-card'><img src='charts\runtime_seconds_level4.png' /><p>runtime_seconds_level4</p></div>
+<div class='image-card'><img src='charts\runtime_seconds_level5.png' /><p>runtime_seconds_level5</p></div>
+<div class='image-card'><img src='charts\runtime_seconds_level6.png' /><p>runtime_seconds_level6</p></div>
+<div class='image-card'><img src='charts\runtime_seconds_level7.png' /><p>runtime_seconds_level7</p></div>
+</div></div>
+<div class='section'>
+<h2>Per-Sample Comparisons</h2>
+<div class='image-grid'>
+<div class='image-card'><img src='comparisons\Level1_A.png' /><p>Level1_A</p></div>
+<div class='image-card'><img src='comparisons\Level1_B.png' /><p>Level1_B</p></div>
+<div class='image-card'><img src='comparisons\Level1_C.png' /><p>Level1_C</p></div>
+<div class='image-card'><img src='comparisons\Level2_A.png' /><p>Level2_A</p></div>
+<div class='image-card'><img src='comparisons\Level2_B.png' /><p>Level2_B</p></div>
+<div class='image-card'><img src='comparisons\Level2_C.png' /><p>Level2_C</p></div>
+<div class='image-card'><img src='comparisons\Level3_A.png' /><p>Level3_A</p></div>
+<div class='image-card'><img src='comparisons\Level3_B.png' /><p>Level3_B</p></div>
+<div class='image-card'><img src='comparisons\Level3_C.png' /><p>Level3_C</p></div>
+<div class='image-card'><img src='comparisons\Level4_A.png' /><p>Level4_A</p></div>
+<div class='image-card'><img src='comparisons\Level4_B.png' /><p>Level4_B</p></div>
+<div class='image-card'><img src='comparisons\Level4_C.png' /><p>Level4_C</p></div>
+<div class='image-card'><img src='comparisons\Level5_A.png' /><p>Level5_A</p></div>
+<div class='image-card'><img src='comparisons\Level5_B.png' /><p>Level5_B</p></div>
+<div class='image-card'><img src='comparisons\Level5_C.png' /><p>Level5_C</p></div>
+<div class='image-card'><img src='comparisons\Level6_A.png' /><p>Level6_A</p></div>
+<div class='image-card'><img src='comparisons\Level6_B.png' /><p>Level6_B</p></div>
+<div class='image-card'><img src='comparisons\Level6_C.png' /><p>Level6_C</p></div>
+<div class='image-card'><img src='comparisons\Level7_A.png' /><p>Level7_A</p></div>
+<div class='image-card'><img src='comparisons\Level7_B.png' /><p>Level7_B</p></div>
+<div class='image-card'><img src='comparisons\Level7_C.png' /><p>Level7_C</p></div>
+</div></div>
+</body></html>
